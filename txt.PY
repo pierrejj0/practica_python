@@ -1,0 +1,5 @@
+mi_archivo = open("metas.txt", "w")
+mi_archivo.write("Dominar lo básico en Python\n")
+mi_archivo.write("Leer el articulo de Sistemas Operativos\n")
+mi_archivo.write("Leer lo de Base de Datos\n")
+mi_archivo.close()

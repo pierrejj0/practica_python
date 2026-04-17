@@ -1,0 +1,3 @@
+Dominar lo básico en Python
+Leer el articulo de Sistemas Operativos
+Leer lo de Base de Datos

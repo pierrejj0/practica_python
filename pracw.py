@@ -1,0 +1,5 @@
+clases_semanales = open("clases.txt", "w")
+clases_semanales.write("Lunes : Razonamiento \n")
+clases_semanales.write("Martes: Numerico\n")
+clases_semanales.write("Verbal\n")
+clases_semanales.close()
